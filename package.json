@@ -1,0 +1,20 @@
+{
+  "name": "com.akbarjahangir.mobiletoolkit",
+  "version": "1.0.0",
+  "displayName": "Unity Mobile Toolkit",
+  "description": "Ready-made systems for Unity mobile games: object pooling, save system, AdMob ads with smart interstitial pacing, Unity IAP, level progress, audio manager and ScriptableObject events.",
+  "unity": "2021.3",
+  "keywords": ["mobile", "admob", "iap", "pooling", "save", "puzzle", "hypercasual"],
+  "author": {
+    "name": "Akbar Jahangir",
+    "email": "jahangirakbar015@gmail.com",
+    "url": "https://github.com/iamakbarJahangir"
+  },
+  "samples": [
+    {
+      "displayName": "Demo",
+      "description": "A minimal scene setup showing pooling, saving, level progress and ads together.",
+      "path": "Samples~/Demo"
+    }
+  ]
+}
