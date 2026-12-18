@@ -1,0 +1,28 @@
+{
+    "name": "AkbarJahangir.MobileToolkit",
+    "rootNamespace": "AkbarJahangir.MobileToolkit",
+    "references": [
+        "UnityEngine.Purchasing",
+        "GoogleMobileAds"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.purchasing",
+            "expression": "4.0.0",
+            "define": "UMT_IAP"
+        },
+        {
+            "name": "com.google.ads.mobile",
+            "expression": "8.0.0",
+            "define": "UMT_ADMOB"
+        }
+    ],
+    "noEngineReferences": false
+}
